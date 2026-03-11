@@ -1,0 +1,64 @@
+# ~/.config/ghostty/config
+
+# --- Font ---
+# Run: ghostty +list-fonts   and copy the exact JetBrains font name you see
+font-family = "JetBrainsMono Nerd Font Mono"
+font-size = 14
+font-thicken = true
+adjust-cell-height = 2
+adjust-icon-height = -5
+
+# --- Catppuccin theme (auto light/dark) ---
+theme = Catppuccin Mocha
+
+# --- Window / padding / transparency ---
+background-opacity = 0.9
+background-blur-radius = 18
+window-padding-x = 12
+window-padding-y = 10
+window-padding-balance = true
+window-save-state = always
+window-theme = auto
+
+# macOS-only niceties (safe to leave on macOS, ignored elsewhere)
+macos-titlebar-style = transparent
+macos-option-as-alt = true
+
+# --- Cursor ---
+cursor-style = bar
+cursor-style-blink = true
+cursor-opacity = 0.85
+
+# --- Mouse & clipboard ---
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+copy-on-select = clipboard
+clipboard-trim-trailing-spaces = true
+
+# --- Shell integration ---
+shell-integration = detect
+
+# --- Handy keybinds ---
+# Tabs
+keybind = cmd+t=new_tab
+keybind = cmd+w=close_surface
+keybind = cmd+shift+left=previous_tab
+keybind = cmd+shift+right=next_tab
+
+# Splits
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = cmd+alt+left=goto_split:left
+keybind = cmd+alt+right=goto_split:right
+keybind = cmd+alt+up=goto_split:top
+keybind = cmd+alt+down=goto_split:bottom
+keybind = cmd+shift+e=equalize_splits
+keybind = cmd+shift+f=toggle_split_zoom
+
+# Font size
+keybind = cmd+plus=increase_font_size:1
+keybind = cmd+minus=decrease_font_size:1
+keybind = cmd+zero=reset_font_size
+
+# Quick config reload
+keybind = cmd+shift+comma=reload_config
