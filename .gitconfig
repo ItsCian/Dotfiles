@@ -1,0 +1,8 @@
+[user]
+	name = Cian Jones
+	email = cian.jonesth@gmail.com
+	signingkey = /Users/cianjones/.ssh/id_ed25519_signing.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true

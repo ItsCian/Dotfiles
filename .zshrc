@@ -67,3 +67,6 @@ alias lbig='eza --only-files -l --sort=size --reverse --icons'
 eval "$(zoxide init zsh)"
 
 alias cd="z"
+
+alias code="code-insiders"
+
